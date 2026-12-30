@@ -179,8 +179,8 @@ The original paper is:
 
 > Kailing Zhou, Chengwei Zhang, Furui Zhan, Wanting Liu, Yihong Li.  
 > *Using a single actor to output personalized policy for different intersections.*  
-> arXiv:2503.07678 (2025); Neural Networks (2026).  
-> DOI: 10.1016/j.neunet.2026.108909
+> Neural Networks 201: 108909 (2026).  
+> [DOI: 10.1016/j.neunet.2026.108909](https://www.sciencedirect.com/science/article/pii/S0893608026003709)
 
 ### Method summary
 
@@ -218,7 +218,7 @@ conda activate hamh
 pip install -r requirements.txt
 ```
 
-Install a PyTorch and `torch-scatter` build matching your CUDA/CPU platform first, then install the remaining requirements. The original runs used PyTorch 2.1.0 + CUDA 12.1, CityFlow 0.1, and one GPU per process.
+Install PyTorch and a `torch-scatter` build matching your CUDA/CPU platform first, then install the remaining requirements. The original runs used PyTorch 2.1.0 + CUDA 12.1, CityFlow 0.1, and one GPU per process.
 
 ### Data
 
