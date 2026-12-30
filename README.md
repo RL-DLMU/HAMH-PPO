@@ -15,11 +15,8 @@
 
 原论文为：
 
-> Kailing Zhou, Chengwei Zhang, Furui Zhan, Wanting Liu, Yihong Li.  
-> *Using a single actor to output personalized policy for different intersections.*  
-> arXiv:2503.07678 (2025); Neural Networks (2026).  
-> DOI: 10.1016/j.neunet.2026.108909
-
+	Kailing Zhou, Chengwei Zhang, Furui Zhan, Wanting Liu, Yihong Li: Using a single actor to output personalized policy for different intersections. Neural Networks 201: 108909 (2026).
+  
 ### 方法概要
 
 HAMH-PPO 使用一个共享 actor 和一个集中式 graph-attention critic。critic 输出 K 个 value heads，actor 输出相位动作分布以及一个 hyper-action 权重向量；这些权重把 K 个 value heads 组合成 PPO/GAE 使用的标量值，使同一个共享 actor 能为不同路口提供个性化的价值估计。
