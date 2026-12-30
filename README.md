@@ -147,13 +147,17 @@ Jinan 使用 `-a hamhppo_rec300_jinan -n cityflow3x4`；Hangzhou 使用 `-a hamh
 ### 论文引用
 
 ```bibtex
-@article{zhou2026hamh,
-  title   = {Using a single actor to output personalized policy for different intersections},
-  author  = {Zhou, Kailing and Zhang, Chengwei and Zhan, Furui and Liu, Wanting and Li, Yihong},
-  journal = {Neural Networks},
-  year    = {2026},
-  doi     = {10.1016/j.neunet.2026.108909},
-  note    = {arXiv:2503.07678}
+@article{ZHOU2026108909,
+title = {Using a single actor to output personalized policy for different intersections},
+journal = {Neural Networks},
+volume = {201},
+pages = {108909},
+year = {2026},
+issn = {0893-6080},
+doi = {https://doi.org/10.1016/j.neunet.2026.108909},
+url = {https://www.sciencedirect.com/science/article/pii/S0893608026003709},
+author = {Kailing Zhou and Chengwei Zhang and Furui Zhan and Wanting Liu and Yihong Li},
+keywords = {Multi-agent reinforcement learning, Adaptive traffic signal control, Personalization policy, Execution efficiency}
 }
 ```
 
