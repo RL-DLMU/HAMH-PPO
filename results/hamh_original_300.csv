@@ -1,0 +1,6 @@
+﻿method,env,mean,std
+HAMH-PPO (original, 300ep, bug retained),mydata4x4,399.40,73.23
+HAMH-PPO (original, 300ep, bug retained),jinan,407.43,19.20
+HAMH-PPO (original, 300ep, bug retained),hangzhou,326.96,1.89
+HAMH-PPO (original, 300ep, bug retained),manhattan,177.84,0.70
+HAMH-PPO (original, 300ep, bug retained),newyork16,635.90,69.38

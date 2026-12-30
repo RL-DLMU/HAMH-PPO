@@ -15,8 +15,11 @@
 
 原论文为：
 
-	Kailing Zhou, Chengwei Zhang, Furui Zhan, Wanting Liu, Yihong Li: Using a single actor to output personalized policy for different intersections. Neural Networks 201: 108909 (2026).
-  
+> Kailing Zhou, Chengwei Zhang, Furui Zhan, Wanting Liu, Yihong Li.  
+> *Using a single actor to output personalized policy for different intersections.*  
+> arXiv:2503.07678 (2025); Neural Networks (2026).  
+> DOI: 10.1016/j.neunet.2026.108909
+
 ### 方法概要
 
 HAMH-PPO 使用一个共享 actor 和一个集中式 graph-attention critic。critic 输出 K 个 value heads，actor 输出相位动作分布以及一个 hyper-action 权重向量；这些权重把 K 个 value heads 组合成 PPO/GAE 使用的标量值，使同一个共享 actor 能为不同路口提供个性化的价值估计。
@@ -144,17 +147,13 @@ Jinan 使用 `-a hamhppo_rec300_jinan -n cityflow3x4`；Hangzhou 使用 `-a hamh
 ### 论文引用
 
 ```bibtex
-@article{ZHOU2026108909,
-title = {Using a single actor to output personalized policy for different intersections},
-journal = {Neural Networks},
-volume = {201},
-pages = {108909},
-year = {2026},
-issn = {0893-6080},
-doi = {https://doi.org/10.1016/j.neunet.2026.108909},
-url = {https://www.sciencedirect.com/science/article/pii/S0893608026003709},
-author = {Kailing Zhou and Chengwei Zhang and Furui Zhan and Wanting Liu and Yihong Li},
-keywords = {Multi-agent reinforcement learning, Adaptive traffic signal control, Personalization policy, Execution efficiency}
+@article{zhou2026hamh,
+  title   = {Using a single actor to output personalized policy for different intersections},
+  author  = {Zhou, Kailing and Zhang, Chengwei and Zhan, Furui and Liu, Wanting and Li, Yihong},
+  journal = {Neural Networks},
+  year    = {2026},
+  doi     = {10.1016/j.neunet.2026.108909},
+  note    = {arXiv:2503.07678}
 }
 ```
 

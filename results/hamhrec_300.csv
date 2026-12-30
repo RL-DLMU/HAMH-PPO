@@ -1,0 +1,6 @@
+﻿method,env,mean,std
+HAMHRec,mydata4x4,527.71,53.45
+HAMHRec,jinan,411.29,34.50
+HAMHRec,hangzhou,327.72,2.49
+HAMHRec,manhattan,178.57,0.85
+HAMHRec,newyork16,636.64,21.35

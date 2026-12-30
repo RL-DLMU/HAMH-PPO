@@ -1,0 +1,76 @@
+path: configs/sim/cityflow_hamhppo_m16.cfg
+includes:
+- configs/tsc/base.yml
+model:
+  name: colight
+  train_model: true
+  graphic: true
+  vehicle_max: 1
+  learning_rate: 3.0e-05
+  c_learning_rate: 0.0005
+  a_learning_rate: 0.0005
+  batch_size: 32
+  head_k: 16
+  gamma: 0.98
+  epsilon: 0.8
+  epsilon_decay: 0.995
+  epsilon_min: 0.01
+  grad_clip: 5.0
+  NEIGHBOR_NUM: 4
+  NEIGHBOR_EDGE_NUM: 4
+  N_LAYERS: 1
+  INPUT_DIM:
+  - 128
+  - 128
+  OUTPUT_DIM:
+  - 128
+  - 128
+  NODE_EMB_DIM:
+  - 128
+  - 128
+  NUM_HEADS:
+  - 5
+  - 5
+  NODE_LAYER_DIMS_EACH_HEAD:
+  - 16
+  - 16
+  OUTPUT_LAYERS: []
+trainer:
+  thread: 1
+  ngpu: -1
+  learning_start: 1000
+  buffer_size: 5000
+  steps: 3600
+  test_steps: 3600
+  action_interval: 10
+  episodes: 300
+  update_model_rate: 1
+  update_target_rate: 50
+logger:
+  log_dir: logger
+  replay_dir: replay
+  save_dir: model
+  data_dir: dataset
+  get_attention: false
+  save_model: true
+  save_rate: 20
+  train_model: true
+  test_model: true
+  load_model: false
+traffic:
+  one_hot: true
+  phase: false
+  thread_num: 1
+  ACTION_PATTERN: set
+  MIN_ACTION_TIME: 10
+  YELLOW_TIME: 5
+  ALL_RED_TIME: 0
+  NUM_PHASES: 8
+  NUM_LANES: 1
+  ACTION_DIM: 2
+  MEASURE_TIME: 10
+  IF_GUI: true
+  DEBUG: false
+  INTERVAL: 1
+  SAVEREPLAY: true
+  RLTRAFFICLIGHT: true

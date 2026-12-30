@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use the original HAMH-PPO method, please cite the paper below. This repository is a maintained research snapshot, not the official authors' release."
+title: "HAMH-PPO maintained research snapshot"
+type: software
+authors:
+  - family-names: "Zhou"
+    given-names: "Kailing"
+  - family-names: "Zhang"
+    given-names: "Chengwei"
+  - family-names: "Zhan"
+    given-names: "Furui"
+  - family-names: "Liu"
+    given-names: "Wanting"
+  - family-names: "Li"
+    given-names: "Yihong"
+preferred-citation:
+  type: article
+  title: "Using a single actor to output personalized policy for different intersections"
+  authors:
+    - family-names: "Zhou"
+      given-names: "Kailing"
+    - family-names: "Zhang"
+      given-names: "Chengwei"
+    - family-names: "Zhan"
+      given-names: "Furui"
+    - family-names: "Liu"
+      given-names: "Wanting"
+    - family-names: "Li"
+      given-names: "Yihong"
+  journal: "Neural Networks"
+  year: 2026
+  identifiers:
+    - type: doi
+      value: "10.1016/j.neunet.2026.108909"
+    - type: arxiv
+      value: "2503.07678"
+  url: "https://arxiv.org/abs/2503.07678"
